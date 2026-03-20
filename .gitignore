@@ -5,4 +5,5 @@ package-lock.json
 
 routes/category.js
 views/404.html
-
+.env
+.DS_Store
