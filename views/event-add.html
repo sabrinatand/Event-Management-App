@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <link href="/bootstrap.min.css" rel="stylesheet" />
+            <link href="lab.css" rel="stylesheet" />
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+            img {
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        </style>
+        </head>
+    <body>
+        <div class="mt-4 p-4 bg-black text-white rounded mb-3" style="background-image: url('/events.png'); background-size:cover;">
+            <div class="d-flex justify-content-center align-items-center h-50">
+                <div class="text-black">
+                <h1 style = "font-family:Arial, sans-serif; font-size: 400%;">Event Detail</h1> 
+            </div>
+        </div>
+    </div>
+        <h5 style="font-family: 'Times New Roman', sans-serif; font-size: 30px;">
+        <center>Add Event Details</center></h5>
+            <div class = "container">
+            <div class = "row">
+            <form action = '/sabrina/add-events' method = 'post'>
+                    <div class="form-group">
+                        <label for="exampleForm">Name</label>
+                        <input type="text" class="form-control" id="exampleForm" name="name" placeholder="Enter name" required>
+                    </br>
+                    <div class="form-group">
+                        <label for="exampleForm">Description</label>
+                        <input type="text" class="form-control" id="exampleForm" name="desc" placeholder="Enter description">
+                    </br>
+                    <div class="form-group">
+                        <label for="exampleForm">Image</label>
+                        <input type="text" class="form-control" id="exampleForm" name="image" placeholder="Enter static resource path">
+                    </br>
+                    <div class="form-group">
+                        <label for="exampleForm">Start Date Time</label>
+                        <input type="datetime-local" class="form-control" id="exampleForm" name="startDateTime" required>
+                    </br>
+                    <div class="form-group">
+                        <label for="exampleForm">Duration in Minutes</label>
+                        <input type="number" class="form-control" id="exampleForm" name="durationInMinutes" placeholder="Enter duration"required>
+                    </br>
+                    <div class="form-group">
+                        <label for="exampleForm">Capacity</label>
+                        <input type="number" class="form-control" id="exampleForm" name="capacity" placeholder="Enter capacity">
+                    </br>
+                    <div class="form-group">
+                        <label for="exampleForm">Tickets Available</label>
+                        <input type="number" class="form-control" id="exampleForm" name="ticketsAvail" placeholder="Enter tickets available">
+                    </br>
+                    <div class="form-group">
+                        <label for="exampleForm">Category ID</label>
+                        <input type="text" class="form-control" id="exampleForm" name="categoryID" placeholder="Enter category ID" required>
+                    </br>
+                    <div class="form-check">
+                      <input type="checkbox" class="form-check-input" id="exampleCheck1" name="isActive">
+                      <label class="form-check-label" for="exampleCheck1">Is Active</label>
+                    </br>
+                </br>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+                </div>
+            </div>
+            </form>
+        </body>
+</html>

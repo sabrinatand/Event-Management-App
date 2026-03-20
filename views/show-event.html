@@ -1,0 +1,49 @@
+<html lang = "en">
+    <head>
+    </head>
+    <body>
+        <h1><%= event.name %></h1>
+
+        <%for (let i=0; i<event.length; i++) {%>
+            <p>Event</p>
+            <p><%= event[i].id %></p>
+            <br></br>
+
+            <p>Name</p>
+            <p><%= event[i].name %></p>
+            <br></br>
+
+            <p>Decription</p>
+            <p><%= event[i].desc %></p>
+            <br></br>
+
+            <p>Start Date Time</p>
+            <p><%= event[i].startDateTime %></p>
+            <br></br>
+
+            <p>End Date Time</p>
+            <p><%= event[i].endDateTime %></p>
+            <br></br>
+
+            <p>Duration</p>
+            <p><%= event[i].durationInMinutes %> Minutes</p>
+            <br></br>
+
+            <p>Is Active</p>
+            <p><%= event[i].isActive %></p>
+            <br></br>
+
+            <p>Capacity</p>
+            <p><%= event[i].capacity %></p>
+            <br></br>
+
+            <p>Tickets Available</p>
+            <p><%= event[i].ticketsAvail %></p>
+            <br></br>
+
+            <p>category Id</p>
+            <p><%= event[i].categoryID %></p>
+            <br></br>
+        <%} %>
+    </body>
+</html>
