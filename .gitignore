@@ -1,7 +1,9 @@
 node_modules/
 package.json
 package-lock.json
-
+vendor/
+tmp/
+logs/
 
 routes/category.js
 views/404.html
